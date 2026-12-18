@@ -1,0 +1,4 @@
+interface:
+  display_name: "forntend_job"
+  short_description: "Startup redesigns with the Sunbird interactive portfolio"
+  default_prompt: "Use $forntend-job to redesign this startup website and end with my hiring pitch and Sunbird portfolio."

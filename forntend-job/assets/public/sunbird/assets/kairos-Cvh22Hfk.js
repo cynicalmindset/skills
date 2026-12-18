@@ -1,0 +1,1 @@
+var e=`/sunbird/assets/resume-CkHfb1JW.pdf`,t=`/sunbird/assets/grid-DQg6w9ma.png`,n=`/sunbird/assets/miki-BDxz8MG0.png`,r=`/sunbird/assets/kairos-Yyaq1qW4.png`;export{e as i,n,t as r,r as t};
